@@ -4,6 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aravind Muraleedharan</title>
+  <meta name="description" content="Aravind Muraleedharan, PhD student at Purdue ECE working on wireless networks, 5G scheduling and optimization." />
+  <meta property="og:title" content="Aravind Muraleedharan" />
+  <meta property="og:description" content="PhD student at Purdue ECE: wireless networks, 5G scheduling and optimization. Research, publications, projects and CV." />
+  <meta property="og:url" content="https://aravindgm.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://aravindgm.com/Resources/IITK.jpg" />
+  <link rel="canonical" href="https://aravindgm.com/" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -11,7 +18,7 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --white: #ffffff; --off-white: #f9f8f6; --light: #f2f0ec;
-      --border: #e2dfd9; --muted: #9a9590; --body: #3a3733;
+      --border: #e2dfd9; --muted: #77726c; --body: #3a3733;
       --heading: #1a1815; --accent: #8b3a2a; --accent-light: #f5ede9;
     }
     body {
@@ -47,7 +54,8 @@
     .hero-tag { display: inline-block; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
     .hero-name { font-family: 'EB Garamond', serif; font-size: clamp(34px, 4vw, 48px); font-weight: 500; color: var(--heading); line-height: 1.08; margin-bottom: 6px; letter-spacing: -0.01em; }
     .hero-sub { font-family: 'EB Garamond', serif; font-size: 17px; font-style: italic; color: var(--muted); margin-bottom: 18px; }
-    .hero-bio { font-size: 14.5px; color: var(--body); line-height: 1.8; max-width: 560px; margin-bottom: 16px; }
+    .hero-bio { font-size: 14.5px; color: var(--body); line-height: 1.75; max-width: 560px; margin-bottom: 12px; }
+    .hero-bio + .hero-affil { margin-top: 4px; }
     .hero-affil { font-size: 13px; color: var(--muted); margin-bottom: 22px; }
     .hero-affil a { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
     .hero-affil a:hover { opacity: 0.7; }
@@ -85,6 +93,21 @@
     .also-on-label { font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); width: 100%; margin-bottom: 2px; }
     .also-on a { font-size: 12.5px; color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--border); padding-bottom: 1px; transition: color 0.2s, border-color 0.2s; }
     .also-on a:hover { color: var(--heading); border-color: var(--heading); }
+
+
+    /* CURRENT RESEARCH */
+    .now-research { margin-top: 26px; max-width: 560px; animation: hR 0.6s ease 0.5s both; }
+    .now-label { font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    .now-card { display: grid; grid-template-columns: 1fr; gap: 12px; padding: 16px 18px; border: 1px solid var(--border); border-radius: 3px; text-decoration: none; color: var(--body); transition: border-color 0.2s; }
+    .now-card:hover { border-color: var(--heading); }
+    .now-fig { width: 100%; max-width: 380px; height: auto; display: block; }
+    .now-text { font-size: 13px; line-height: 1.6; }
+    .now-text strong { color: var(--heading); font-weight: 500; }
+    .now-more { display: block; margin-top: 4px; font-size: 12px; color: var(--accent); }
+    .now-pub { margin-top: 10px; font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+    .now-pub a { color: var(--body); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+    .now-pub a:hover { color: var(--accent); }
+    
 
     /* FOOTER */
     footer {
@@ -183,10 +206,15 @@
         <p class="hero-bio">
           I work on wireless networks, mostly on one question: how should a 5G base station decide, every millisecond,
           who gets the radio? Lately that means applications like XR and factory robots, which send video, audio and
-          control together and only work if all of it arrives on time. It sounds narrow until you're in it, then it
-          touches everything: optimization theory, systems design, simulation, real-time decisions under uncertainty.
-          Before this, IIT Kanpur for signal processing and communication networks, and a stint in embedded
-          systems writing bare-metal firmware for BLE, Zigbee, LoRa, and 5G.
+          control together and only work if every one of those streams gets what it needs. It sounds narrow until
+          you're in it, then it touches everything: optimization theory, systems design, simulation, real-time
+          decisions under uncertainty.
+        </p>
+        <p class="hero-bio">
+          Before this, IIT Kanpur for signal processing and communication networks, and a stint in embedded systems
+          writing bare-metal firmware for Zigbee and LoRa devices, with some early tinkering with BLE beacons.
+        </p>
+        <p class="hero-bio">
           Outside the lab: ham radio operator (VU2LWH), two-time Google Science Fair Asia-Pacific finalist,
           trained Carnatic vocalist and mridangam player, and a guitarist of considerably humbler standing.
           Online I go by Aravind Gitamuralee — a surname I made from both my parents' names, a small tribute
@@ -202,6 +230,10 @@
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
             <span id="email-btn-text">Email</span>
           </span>
+          <a href="research/index.html" class="btn btn-outline">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20"/><path d="M5 20V10"/><path d="M10 20V4"/><path d="M15 20v-7"/><path d="M20 20V8"/></svg>
+            Research
+          </a>
           <a href="https://scholar.google.com/citations?user=fBL3iMkAAAAJ&hl=en" target="_blank" rel="noopener" class="btn btn-outline">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
             Scholar
@@ -219,6 +251,42 @@
             CV
           </a>
         </div>
+        <div class="now-research">
+          <div class="now-label">Current research</div>
+          <a href="research/index.html" class="now-card">
+            <svg class="now-fig" viewBox="0 0 300 96" role="img" aria-label="An application's video, audio and control flows go into a MAC scheduler, which assigns radio resource blocks">
+              <rect x="2" y="6" width="82" height="84" rx="4" fill="#f5ede9" stroke="#8b3a2a" stroke-width="1"/>
+              <text x="43" y="19" text-anchor="middle" font-size="8.5" fill="#8b3a2a" font-family="DM Sans, sans-serif" letter-spacing="0.6">ONE APP</text>
+              <g font-family="DM Sans, sans-serif" font-size="10" fill="#3a3733" text-anchor="middle">
+                <rect x="12" y="26" width="62" height="16" rx="3" fill="#fff" stroke="#e2dfd9"/><text x="43" y="37.5">Video</text>
+                <rect x="12" y="47" width="62" height="16" rx="3" fill="#fff" stroke="#e2dfd9"/><text x="43" y="58.5">Audio</text>
+                <rect x="12" y="68" width="62" height="16" rx="3" fill="#fff" stroke="#e2dfd9"/><text x="43" y="79.5">Control</text>
+              </g>
+              <g stroke="#77726c" stroke-width="1" fill="none">
+                <path d="M74 34 C100 34 104 48 126 48"/><path d="M74 55 L126 48"/><path d="M74 76 C100 76 104 48 126 48"/>
+              </g>
+              <rect x="126" y="30" width="78" height="36" rx="4" fill="#1a1815"/>
+              <text x="165" y="45" text-anchor="middle" font-size="9.5" fill="#fff" font-family="DM Sans, sans-serif">MAC</text>
+              <text x="165" y="57" text-anchor="middle" font-size="9.5" fill="#fff" font-family="DM Sans, sans-serif">scheduler</text>
+              <path d="M204 48 L226 48" stroke="#77726c" stroke-width="1"/><path d="M222 44 L227 48 L222 52" stroke="#77726c" fill="none"/>
+              <g>
+                <rect x="232" y="22" width="14" height="14" fill="#8b3a2a"/><rect x="249" y="22" width="14" height="14" fill="#8b3a2a"/><rect x="266" y="22" width="14" height="14" fill="#e2dfd9"/><rect x="283" y="22" width="14" height="14" fill="#8b3a2a"/>
+                <rect x="232" y="39" width="14" height="14" fill="#e2dfd9"/><rect x="249" y="39" width="14" height="14" fill="#8b3a2a"/><rect x="266" y="39" width="14" height="14" fill="#8b3a2a"/><rect x="283" y="39" width="14" height="14" fill="#e2dfd9"/>
+                <rect x="232" y="56" width="14" height="14" fill="#8b3a2a"/><rect x="249" y="56" width="14" height="14" fill="#e2dfd9"/><rect x="266" y="56" width="14" height="14" fill="#8b3a2a"/><rect x="283" y="56" width="14" height="14" fill="#8b3a2a"/>
+              </g>
+              <text x="264.5" y="84" text-anchor="middle" font-size="8.5" fill="#77726c" font-family="DM Sans, sans-serif">radio resources</text>
+            </svg>
+            <div class="now-text">
+              <strong>Application-aware 5G scheduling.</strong> An XR headset or factory robot is served only when
+              its video, audio and control flows all meet their requirements. I study when a scheduler that knows
+              this does better, with theory and a new MAC scheduler in ns-3/5G-LENA. <span class="now-more">Paper in preparation · more &rarr;</span>
+            </div>
+          </a>
+          <div class="now-pub">
+            Selected publication:
+            <a href="https://doi.org/10.1109/NCC63735.2025.10982844" target="_blank" rel="noopener">Optimal Transmission Sequence Design with ISI Matching in Molecular Communication</a>, NCC 2025
+          </div>
+        </div>
       </div>
 
       <div>
@@ -233,7 +301,7 @@
         <div class="currently">
           <div class="currently-label">Currently</div>
           <div class="currently-item">
-            Scheduling 5G apps whose flows must all arrive on time
+            Scheduling 5G apps that need all their flows served
             <em>at the desk</em>
           </div>
           <div class="currently-item">
