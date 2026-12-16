@@ -97,6 +97,11 @@
     .lab-link-outline { border: 1.5px solid var(--border); color: var(--body); }
     .lab-link-outline:hover { border-color: var(--heading); color: var(--heading); }
 
+    .lab-section-note a { color: var(--accent); }
+    .pub-list { list-style: none; display: flex; flex-direction: column; gap: 18px; }
+    .pub-list li { font-size: 14.5px; color: var(--body); line-height: 1.7; padding-left: 16px; border-left: 2px solid var(--border); }
+    .pub-list .pub-title { font-family: 'EB Garamond', serif; font-size: 18px; color: var(--heading); display: block; }
+    .pub-list .pub-venue { font-size: 13px; color: var(--muted); }
     .lab-card-wip {
       border-style: dashed; background: var(--off-white);
       display: flex; flex-direction: column; align-items: center;
@@ -146,16 +151,77 @@
     <a href="https://brainkapi.blogspot.com/" target="_blank">Brain Dump</a>
     <a href="index.html" class="here">Lab</a>
     <a href="../photos/index.html">Photographs</a>
-    <a href="../Resources/Aravind_CV_3.26.pdf" target="_blank">CV</a>
+    <a href="../Resources/Aravind_Muraleedharan_Resume.pdf" target="_blank">CV</a>
   </nav>
 
   <div class="page-header">
-    <div class="page-label">Projects</div>
+    <div class="page-label">Research &amp; Projects</div>
     <h1 class="page-title">Lab</h1>
-    <p class="page-sub">Coursework, and things built for fun, curiosity, or mild frustration with the existing options.</p>
+    <p class="page-sub">Research, coursework, and things built for fun, curiosity, or mild frustration with the existing options.</p>
   </div>
 
   <div class="lab-wrap">
+
+    <!-- ── RESEARCH ── -->
+    <section class="lab-section">
+      <div class="lab-section-head">
+        <h2 class="lab-section-title">Research</h2>
+        <p class="lab-section-note">The day job.</p>
+      </div>
+      <div class="lab-grid">
+
+        <div class="lab-card fade-in">
+          <div class="lab-icon">📡</div>
+          <span class="lab-status status-live">Ongoing · PhD, Purdue</span>
+          <div class="lab-title">Application-Aware 5G Scheduling</div>
+          <p class="lab-desc">
+            XR and industrial applications send several flows at once (video, audio, control) and work
+            only if all of them meet their requirements, yet 5G schedulers decide per flow or per user.
+            I study when scheduling an application's flows together pays off: theory (a constrained MDP,
+            and when knowing the application can and cannot help) and a new MAC scheduler built in
+            ns-3/5G-LENA. Paper in preparation.
+          </p>
+          <div class="lab-tags">
+            <span class="tag">5G NR MAC</span>
+            <span class="tag">ns-3 / 5G-LENA</span>
+            <span class="tag">C++</span>
+            <span class="tag">Optimization</span>
+          </div>
+        </div>
+
+        <div class="lab-card fade-in">
+          <div class="lab-icon">🧬</div>
+          <span class="lab-status status-course">M.S. Thesis · IIT Kanpur</span>
+          <div class="lab-title">Transmission Design for Molecular Communication</div>
+          <p class="lab-desc">
+            Communication where radio fails, for example between nano-robots inside the body, using
+            molecules instead of waves. Designed transmission sequences that match inter-symbol
+            interference across symbols. Published at NCC 2025.
+          </p>
+          <div class="lab-tags">
+            <span class="tag">Signal Processing</span>
+            <span class="tag">Coding</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── PUBLICATIONS ── -->
+    <section class="lab-section">
+      <div class="lab-section-head">
+        <h2 class="lab-section-title">Publications</h2>
+        <p class="lab-section-note">Also on <a href="https://scholar.google.com/citations?user=fBL3iMkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+      </div>
+      <ul class="pub-list">
+        <li><span class="pub-title">Application-Aware Downlink Scheduling for Jointly Required QoS Flows</span>
+            A. Muraleedharan, K. T. Kim. <span class="pub-venue">Manuscript in preparation.</span></li>
+        <li><span class="pub-title">Optimal Transmission Sequence Design with ISI Matching in Molecular Communication</span>
+            A. Muraleedharan, A. K. Gupta. <span class="pub-venue">National Conference on Communications (NCC), 2025.</span></li>
+        <li><span class="pub-title">An Inexpensive Unmanned Aquatic Vehicle for Underwater Human Detection</span>
+            M. Aravind <em>et al.</em> <span class="pub-venue">AIP Conference Proceedings 2222, 040015, 2020.</span></li>
+      </ul>
+    </section>
 
     <!-- ── ACADEMIC ── -->
     <section class="lab-section">
@@ -300,6 +366,28 @@
             <a href="../Projects/MTranspose.html" class="lab-link lab-link-primary">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               Launch
+            </a>
+          </div>
+        </div>
+
+        <div class="lab-card fade-in">
+          <div class="lab-icon">⏱️</div>
+          <span class="lab-status status-wip">Systems</span>
+          <div class="lab-title">Deadline-Aware LLM Inference Scheduler</div>
+          <p class="lab-desc">
+            What if a local LLM served requests the way a real-time OS serves tasks? A C++ scheduler
+            over llama.cpp comparing earliest-deadline-first, FCFS and fixed priority on mixed-deadline
+            request streams, with schedulability analysis.
+          </p>
+          <div class="lab-tags">
+            <span class="tag">C++</span>
+            <span class="tag">llama.cpp</span>
+            <span class="tag">Real-Time Scheduling</span>
+          </div>
+          <div class="lab-links">
+            <a href="https://github.com/agm-19/edf-llm-scheduler" target="_blank" rel="noopener" class="lab-link lab-link-outline">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              GitHub
             </a>
           </div>
         </div>
