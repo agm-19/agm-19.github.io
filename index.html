@@ -106,6 +106,12 @@
     .now-more { display: block; margin-top: 4px; font-size: 12px; color: var(--accent); }
     
 
+    .now-extra { margin-top: 12px; font-size: 12.5px; line-height: 1.7; color: var(--body); }
+    .now-extra > div { margin-bottom: 10px; }
+    .now-k { display: block; margin-bottom: 1px; font-size: 10.5px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+    .now-extra a { color: var(--body); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+    .now-extra a:hover { color: var(--accent); }
+
     /* FOOTER */
     footer {
       flex-shrink: 0;
@@ -279,6 +285,14 @@
               this does better, with theory and a new MAC scheduler in ns-3/5G-LENA. <span class="now-more">Paper in preparation · more &rarr;</span>
             </div>
           </a>
+          <div class="now-extra">
+            <div><span class="now-k">Interests</span> RAN &amp; MAC scheduling · radio resource management · QoS · network optimization</div>
+            <div><span class="now-k">Recent projects</span>
+              <a href="https://github.com/agm-19/edf-llm-scheduler" target="_blank" rel="noopener">Deadline-aware LLM inference scheduler (C++)</a> ·
+              <a href="https://github.com/agm-19/Final-Project-ECE-695" target="_blank" rel="noopener">RAN slicing with reinforcement learning</a> ·
+              <a href="lab/index.html" style="white-space:nowrap">all projects &rarr;</a>
+            </div>
+          </div>
         </div>
       </div>
 
